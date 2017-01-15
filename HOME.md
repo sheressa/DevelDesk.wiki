@@ -1,1 +1,1 @@
-Welcome to the DevelDesk: S.A.R.A
+Welcome to the DevelDesk
